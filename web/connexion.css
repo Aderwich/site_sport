@@ -1,0 +1,18 @@
+.back-home{margin-left:auto;font-size:14px;font-weight:650;color:var(--navy)}
+.login-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,5vw,80px);padding:clamp(28px,5vw,75px) 0;align-items:center;min-height:65vh}
+.login-intro h1{font:500 clamp(38px,4.5vw,65px)/1.06 Georgia,serif;letter-spacing:-1.8px;margin:12px 0}
+.login-intro>p,.login-card>p{color:var(--muted)}
+.level-list{display:grid;gap:10px;margin-top:24px}
+.level{display:flex;align-items:center;gap:13px;text-align:left;background:white;border:1px solid var(--border);border-radius:11px;padding:12px;color:var(--ink)}
+.level.selected{border-color:#a78b50;background:#fffaf0}
+.level-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:9px;background:var(--navy);color:var(--gold);font-weight:700}
+.level b,.level small{display:block}
+.level small{color:var(--muted);font-size:13px}
+.login-card{border:1px solid var(--border);border-radius:17px;padding:clamp(22px,3vw,44px);background:white;box-shadow:0 12px 30px #10243d0c}
+.login-card h2{font:500 clamp(27px,3vw,40px)/1.15 Georgia,serif;margin:8px 0}
+.sample-field{margin:17px 0}
+.sample-field span{display:block;font-size:13px;font-weight:650;margin-bottom:5px}
+.sample-field div{border:1px solid var(--border);background:#f5f7f9;color:var(--muted);border-radius:8px;padding:11px 12px;font-size:14px}
+.demo-note{font-size:13px;color:var(--muted);margin:16px 0}
+.directory-button{display:inline-flex;background:var(--navy);color:white;border-radius:8px;padding:11px 16px;font-weight:650;font-size:14px}
+@media(max-width:800px){.login-layout{grid-template-columns:1fr}}

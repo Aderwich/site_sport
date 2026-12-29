@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#263d59"/><stop offset="1" stop-color="#101c2e"/></linearGradient>
+ <linearGradient id="cloth" x2=".9" y2="1"><stop stop-color="#789bb9"/><stop offset=".5" stop-color="#315d86"/><stop offset="1" stop-color="#193c62"/></linearGradient>
+ <linearGradient id="skin" x2="1" y2="1"><stop stop-color="#e6b890"/><stop offset="1" stop-color="#a76d52"/></linearGradient>
+ <pattern id="lines" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32L32 0" stroke="#fff" stroke-opacity=".07"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0h800v530H0z"/><path fill="url(#lines)" d="M0 0h800v530H0z"/>
+<g fill="none" stroke="#cfb275" opacity=".35"><circle cx="495" cy="250" r="176"/><circle cx="495" cy="250" r="193"/><circle cx="495" cy="250" r="211"/></g>
+<path d="M0 450L800 355v175H0z" fill="#101b2a" opacity=".65"/>
+<path d="M72 480L733 408M180 507l590-63" stroke="#8da2b4" opacity=".26"/>
+<ellipse cx="443" cy="480" rx="245" ry="15" fill="#091322" opacity=".6"/>
+<!-- Original stylized martial arts illustration -->
+<g stroke="#14283e" stroke-width="3" stroke-linejoin="round">
+ <path d="M455 262 Q415 277 382 306 L276 364 216 381 208 407 260 412 325 397 427 353 490 315Z" fill="url(#cloth)"/>
+ <path d="M220 380l-29 4-36 18-22 9q-8 10 7 14l47-3 32-14 11-16z" fill="url(#skin)"/>
+ <path d="M476 277 Q515 266 538 293 L589 356 617 424 600 444 570 435 537 383 477 343 438 318Z" fill="url(#cloth)"/>
+ <path d="M596 425l20 1 11 20 26 12q10 12-4 16l-39-6-24-19z" fill="url(#skin)"/>
+ <path d="M452 146 Q473 136 501 151 L535 182 516 239 507 285 Q481 303 440 288 L417 238 416 188Z" fill="url(#cloth)"/>
+ <path d="M459 149l20 49 28-43-10 65-21 39-37-85" fill="#426d93"/>
+ <path d="M424 170 Q408 170 391 192 L350 213 304 201 293 225 350 246 Q367 250 383 239 L439 214Z" fill="url(#cloth)"/>
+ <path d="M304 201l-18-11-17-3-18 7 2 10 13 9 27 11 9-7z" fill="url(#skin)"/>
+ <path d="M505 160 Q526 158 545 184 L570 204 604 177 620 193 583 233 Q566 247 550 235 L509 212Z" fill="url(#cloth)"/>
+ <path d="M603 178l13-19 13-9 14 1 6 9-12 18-19 16z" fill="url(#skin)"/>
+ <path d="M446 274q31 13 65-2l-3 18q-35 15-69-1z" fill="#d9b653"/>
+ <path d="M474 287l-17 52 13 8 16-53 14 39 13-4-19-45z" fill="#c5a148"/>
+ <path d="M464 132l-3 25 20 20 19-25-8-23z" fill="url(#skin)"/>
+ <path d="M450 86q14-22 37-17 30 6 29 35l-10 26-19 15-23-10-14-22z" fill="url(#skin)"/>
+ <path d="M450 110q-12-13-4-32 9-25 39-24 29 1 36 24l-6 23-9-7-3-14q-26 16-49 13z" fill="#192232"/>
+</g>
+<g fill="none" stroke="#9fb3c5" stroke-opacity=".55" stroke-width="2"><path d="M431 215l17 44m53-51-12 44M393 310l-54 44m165-40 52 49m-280 13 47-17m224 11 29 41"/></g>
+</svg>

@@ -1,0 +1,41 @@
+.sport-toolbar{margin:14px 0;gap:10px}
+.sport-toolbar input{flex:1;min-width:150px}
+.athlete-thumb{width:38px;height:38px;object-fit:cover;border-radius:7px;display:block}
+.bulk-bar{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:12px 0;color:#596b7e;font-size:13px}
+.bulk-menu{position:relative}
+.bulk-menu summary{list-style:none;cursor:pointer;border:1px solid #dce2e8;border-radius:8px;background:white;color:#14263d;font-size:25px;line-height:1;padding:6px 12px}
+.bulk-menu summary::-webkit-details-marker{display:none}
+.bulk-options{position:absolute;right:0;top:calc(100% + 5px);z-index:3;min-width:185px;padding:5px;background:white;border:1px solid #dce2e8;border-radius:9px;box-shadow:0 8px 20px #14263d20}
+.bulk-options button{display:block;width:100%;text-align:left;padding:9px;border-radius:6px;background:white;color:#14263d;font-size:13px}
+.bulk-options button:hover:not(:disabled){background:#edf1f5}
+.bulk-options button:disabled{opacity:.45;cursor:default}
+.athlete-name{background:none;color:#234e78;font-weight:650;padding:0;text-decoration:underline;text-underline-offset:3px}
+.insurance-select{font-size:12px;padding:6px;min-width:100px}
+.athlete-select,#select-visible{width:16px;height:16px;accent-color:#14263d}
+#sport-athlete-form{margin-top:14px}
+#sport-athlete-form h4{font-size:17px;margin:20px 0 7px}
+#sport-athlete-form .form-row{gap:0 14px}
+#guardian-fields{padding:12px 0 20px}
+#guardian-fields[hidden]{display:none}
+#sport-results .table-wrap{max-width:100%}
+#sport-results td{vertical-align:middle}
+#sport-results .mini{white-space:nowrap}
+#workspace .panel .table-wrap{margin:0}
+.brand-logo{width:48px;height:48px;object-fit:contain}
+.club-detail-logo{width:56px;height:56px;object-fit:contain;border-radius:8px}
+#club-detail .actions{margin-top:14px}
+.sidebar-group{margin:5px 0}
+.sidebar-group summary{cursor:pointer;padding:10px 12px;font-size:14px;font-weight:700;color:white}
+.sidebar-group button{padding-left:22px;font-size:13px}
+.sport-context{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.sport-context>div{background:#f1f4f7;border:1px solid #dce2e8;border-radius:8px;padding:10px 12px}
+.sport-context small,.sport-context b{display:block}
+.sport-context small{color:#617084;font-size:12px}
+@media(max-width:600px){.sport-context{grid-template-columns:1fr}}
+.club-management{grid-template-columns:minmax(0,1fr) 235px}
+.club-management .sidebar{grid-column:2;grid-row:1}
+.club-management #workspace{grid-column:1;grid-row:1;min-width:0}
+@media(max-width:900px){
+  .club-management{grid-template-columns:1fr}
+  .club-management .sidebar,.club-management #workspace{grid-column:1;grid-row:auto}
+}

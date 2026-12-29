@@ -1,0 +1,7 @@
+.comp-area .panel{margin:1rem 0}
+.comp-form{max-width:900px}
+.comp-form .field{margin:.7rem 0}
+.comp-form label input,.comp-form label select,.comp-quotas input{display:block;width:100%;margin-top:.35rem}
+.comp-quotas,.comp-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:.8rem 0}
+.comp-choices label{padding:.5rem;background:#f1f5f8;border-radius:.4rem}
+.comp-area [hidden]{display:none!important}
